@@ -1,0 +1,10 @@
+data file                    data/example_cv_SYNTHETIC.csv
+points used                  41  (-10.00 V to 0.00 V)
+assumed area                 1.000e-03 cm^2
+fitted light-side doping N   2.092e+15 cm^-3  (+-1.2 %)  [analytic fit]
+Vbi (tied to doping)         0.852 V  (heavy side 1e+19 cm^-3)
+Vbi in the simulated device  0.852 V
+parasitic capacitance Cp     0.710 pF +- 0.034 pF
+analytic-model fit           RMS error 0.96 %
+zero-bias C (measured)       15.500 pF
+drift-diffusion vs measured  RMS error 2.15 %, max 8.14 %

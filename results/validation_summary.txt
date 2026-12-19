@@ -1,0 +1,6 @@
+J(0.6V) / Shockley                  1.0003
+min ideality                        1.0143
+C(-5V) / depletion approx           1.0001
+N_eff from Mott-Schottky / input    0.9989
+Mott-Schottky intercept [V]         0.7722
+Vbi - 2kT/q analytic [V]            0.7817
